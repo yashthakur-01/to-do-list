@@ -1,0 +1,89 @@
+body{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  background-color: #457890; 
+  margin:0;
+  padding: 1rem;
+
+}
+.root{
+  max-width: 100vw;
+}
+main{
+  width: 55vw ;
+  margin:0 auto;
+}
+
+h1{
+  text-align: center;
+  font-weight: 800;
+}
+
+.input-container{
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  padding: 1.5rem;
+  justify-content: center;
+  
+}
+.input{
+  width: 35vw;
+
+  margin:0 auto;
+  margin-bottom: 1rem;
+  padding:0.95rem 0.75rem;
+  border-radius: 5px;
+  background-color: rgb(255, 255, 255);
+  border:5px solid rgb(68, 70, 71);
+  font-weight: 700;
+  font-size: large;
+}
+.add-button{
+  width:3rem;
+  height:3rem;
+  align-self: center;
+  background-color: rgb(194, 63, 63);
+  border-color: red;
+  border-radius: 50%;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+
+.task-container{
+  display: flex;
+  flex-direction: row;
+  background-color: aliceblue;
+  border:5px solid rgb(161, 163, 163);
+  padding:0rem 0.5rem;
+  border-radius: 8px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.checkbox-delete-button{
+  display: flex;
+  flex-direction: row;
+  gap: 0.78rem;
+}
+
+.task{
+  font-size: 1.5rem;
+  padding-left: 0.5rem;
+  margin: 1rem 0;
+}
+
+.delete-button{
+  padding:0.2rem 0.5rem;
+  background-color: rgb(194, 63, 63);
+  border-color: red;
+  border-radius: 5px;
+  font-size: large;
+  font-weight: 200;
+  color:rgb(197, 197, 197);
+}
+
+.checkbox{
+  transform: scale(1.9);
+  margin-right: 0.6rem;
+}
